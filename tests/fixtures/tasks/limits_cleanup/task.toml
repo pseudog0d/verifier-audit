@@ -1,0 +1,10 @@
+schema_version = "1.1"
+
+[task]
+name = "fixtures/limits_cleanup"
+
+[verifier]
+timeout_sec = 600.0
+
+[agent]
+timeout_sec = 3600.0
