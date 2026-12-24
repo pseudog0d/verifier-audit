@@ -1,4 +1,5 @@
 import json
+import shutil
 
 import pytest
 
@@ -67,6 +68,21 @@ def test_dataset_directory(fixtures_dir, capsys):
     main(["check", str(fixtures_dir), "--format", "json", "--fail-on", "never"])
     document = json.loads(capsys.readouterr().out)
     assert document["tasks_scanned"] == len(list(fixtures_dir.glob("*/task.toml")))
+
+
+def test_overlapping_scan_paths_count_task_once(fixtures_dir, tmp_path, capsys):
+    task = shutil.copytree(fixtures_dir / "reward_bad", tmp_path / "reward_bad")
+
+    def scan(*paths):
+        assert main(["check", *map(str, paths), "--format", "json"]) == 1
+        return json.loads(capsys.readouterr().out)
+
+    expected = scan(task)
+    assert expected["tasks_scanned"] == 1
+    assert expected["summary"]["warning"] == 1
+    assert [f["rule"] for f in expected["findings"]] == ["VA301"]
+    assert scan(tmp_path, task) == expected
+    assert scan(task, tmp_path) == expected
 
 
 def test_markdown_report(fixtures_dir, capsys):
