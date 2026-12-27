@@ -54,6 +54,10 @@ def test_seeded_draws_are_not_reported():
     assert hits("random_ok", "VA102") == set()
 
 
+def test_seed_split_only_flags_the_numpy_draw():
+    assert hits("seed_split", "VA102") == {(PY, 9, WARN)}
+
+
 # VA103 nondeterministic-ids
 
 
