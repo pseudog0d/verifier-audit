@@ -100,6 +100,22 @@ def test_missing_path_and_bad_toml(tmp_path, capsys):
     assert "cannot read task.toml" in capsys.readouterr().err
 
 
+def test_partial_scan_errors_with_fail_on_never(fixtures_dir, tmp_path, capsys):
+    bad_toml = tmp_path / "task.toml"
+    bad_toml.write_text("not = [valid")
+    valid = str(fixtures_dir / "reward_bad")
+    flags = ["--format", "json", "--fail-on", "never"]
+
+    assert main(["check", str(tmp_path), valid, *flags]) == 2
+    captured = capsys.readouterr()
+    assert str(bad_toml) in captured.err
+    document = json.loads(captured.out)
+    assert document["tasks_scanned"] == 1
+    assert document["summary"]["by_rule"] == {"VA301": 1}
+
+    assert main(["check", valid, *flags]) == 0
+
+
 def test_rules_command(capsys):
     assert main(["rules"]) == 0
     out = capsys.readouterr().out
