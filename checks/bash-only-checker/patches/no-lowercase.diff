@@ -1,0 +1,5 @@
+--- a/slug/core.py
++++ b/slug/core.py
+@@ -5 +5 @@
+-    text = re.sub("['\u2019]", '', text.lower())
++    text = re.sub("['\u2019]", '', text)

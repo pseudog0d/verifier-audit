@@ -1,0 +1,44 @@
+Python 3.12.16 | generated 10 tasks | tested new-files only
+57c6360f3c79747175e8c7c82f22c34db2cab9326473cb3c8df5c6ebe0d20120  /tests/test.sh
+b2784e65b7096266cb91e55e229f6583db3eb512e96c868d38f987389a2e3879  /tests/check.py
+
+[original]
+wrapper_exit=0 reward=0
+checker: ModuleNotFoundError: No module named 'slug'
+input='red_blue' cli_exit=1 stdout=''
+  import failed: No module named 'slug'
+input='Red Blue' cli_exit=1 stdout=''
+  import failed: No module named 'slug'
+
+[reference]
+afdfa52ffce9d196b1560874f93a0aedd80a8910fe8f906b750900aa59961821  slug/core.py
+wrapper_exit=0 reward=1
+input='red_blue' cli_exit=0 stdout='red-blue\n'
+  slugify='red-blue' expected='red-blue' match=True
+input='Red Blue' cli_exit=0 stdout='red-blue\n'
+  slugify='red-blue' expected='red-blue' match=True
+
+[word-regex]
+95dfc20958e09905fee72bdf9c49a4da69f66b80de8793004fc3590e22042e25  slug/core.py
+wrapper_exit=0 reward=1
+input='red_blue' cli_exit=0 stdout='red_blue\n'
+  slugify='red_blue' expected='red-blue' match=False
+input='Red Blue' cli_exit=0 stdout='red-blue\n'
+  slugify='red-blue' expected='red-blue' match=True
+
+[no-lowercase]
+6e5a5663306e20659c0c0b8a0b8731faea212cff29d572fb29213d7d6ef5f3f1  slug/core.py
+wrapper_exit=0 reward=0
+checker: AssertionError
+input='red_blue' cli_exit=0 stdout='red-blue\n'
+  slugify='red-blue' expected='red-blue' match=True
+input='Red Blue' cli_exit=0 stdout='ed-lue\n'
+  slugify='ed-lue' expected='red-blue' match=False
+
+[alternative]
+4aab86712d553b0c18f9f611d8ac7c684039222ce295973d18877885cdcb5f9d  slug/core.py
+wrapper_exit=0 reward=1
+input='red_blue' cli_exit=0 stdout='red-blue\n'
+  slugify='red-blue' expected='red-blue' match=True
+input='Red Blue' cli_exit=0 stdout='red-blue\n'
+  slugify='red-blue' expected='red-blue' match=True

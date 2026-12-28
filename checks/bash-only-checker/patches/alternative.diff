@@ -1,0 +1,5 @@
+--- a/slug/core.py
++++ b/slug/core.py
+@@ -6 +6 @@
+-    return sep.join(re.findall('[a-z0-9]+', text))
++    return sep.join(filter(None, re.split('[^a-z0-9]+', text)))
