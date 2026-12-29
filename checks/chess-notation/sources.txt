@@ -1,0 +1,4 @@
+python@sha256:8ecf205d1da0963036b80808e1d91b2a92c6eb305ecf9e663b5b4934e33d0f1f
+34a4bf54c70456b93faae864797f911736ae902619ddfe76a98da789987afee1 article.html https://raw.githubusercontent.com/alexandershov/playing-chess-with-astra-and-fable/7425f5e2cc8bb5225d5f92077d30b1f5085be2f0/index.html
+1704cfde4ab4009217bc7f8f6151a96abdff5b9f099b34100719ae398a85282a study.pgn https://lichess.org/api/study/b8kefT7u.pgn
+a8b43e5678fdb3000695bdaa573117ad683761e5ca38e591c4826eba6d25bb39 chess-1.11.2.tar.gz https://files.pythonhosted.org/packages/93/09/7d04d7581ae3bb8b598017941781bceb7959dd1b13e3ebf7b6a2cd843bc9/chess-1.11.2.tar.gz

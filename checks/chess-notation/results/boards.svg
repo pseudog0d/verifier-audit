@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="526" viewBox="0 0 940 526" role="img">
+<title>Black to move. From e8 to d7 in two games.</title>
+<desc>Game 2: e8 holds a white rook. Game 4: e8 holds a black bishop. White is at the bottom.</desc>
+<rect width="940" height="526" fill="#152639" rx="14"/>
+<g fill="#f8fafc" font-family="sans-serif" text-anchor="middle">
+<g transform="translate(38 0)">
+<text x="200" y="33" font-size="21" font-weight="bold">Game 2 · after Re8+</text>
+<text x="200" y="59" font-size="19">Black to move · e8d7: illegal</text>
+<text x="-15" y="108" font-size="15">8</text>
+<rect x="0" y="78" width="50" height="50" fill="#ecf0ec"/>
+<rect x="50" y="78" width="50" height="50" fill="#8aa5b3"/>
+<rect x="100" y="78" width="50" height="50" fill="#ecf0ec"/>
+<text x="125" y="117" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9818;</text>
+<rect x="150" y="78" width="50" height="50" fill="#8aa5b3"/>
+<rect x="200" y="78" width="50" height="50" fill="#f8be57"/>
+<text x="225" y="117" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9820;</text>
+<rect x="250" y="78" width="50" height="50" fill="#8aa5b3"/>
+<rect x="300" y="78" width="50" height="50" fill="#ecf0ec"/>
+<rect x="350" y="78" width="50" height="50" fill="#8aa5b3"/>
+<text x="-15" y="158" font-size="15">7</text>
+<rect x="0" y="128" width="50" height="50" fill="#8aa5b3"/>
+<text x="25" y="167" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="50" y="128" width="50" height="50" fill="#ecf0ec"/>
+<text x="75" y="167" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="100" y="128" width="50" height="50" fill="#8aa5b3"/>
+<text x="125" y="167" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="150" y="128" width="50" height="50" fill="#47ccac"/>
+<rect x="200" y="128" width="50" height="50" fill="#8aa5b3"/>
+<rect x="250" y="128" width="50" height="50" fill="#ecf0ec"/>
+<rect x="300" y="128" width="50" height="50" fill="#8aa5b3"/>
+<rect x="350" y="128" width="50" height="50" fill="#ecf0ec"/>
+<text x="375" y="167" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<text x="-15" y="208" font-size="15">6</text>
+<rect x="0" y="178" width="50" height="50" fill="#ecf0ec"/>
+<rect x="50" y="178" width="50" height="50" fill="#8aa5b3"/>
+<text x="75" y="217" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9821;</text>
+<rect x="100" y="178" width="50" height="50" fill="#ecf0ec"/>
+<rect x="150" y="178" width="50" height="50" fill="#8aa5b3"/>
+<rect x="200" y="178" width="50" height="50" fill="#ecf0ec"/>
+<rect x="250" y="178" width="50" height="50" fill="#8aa5b3"/>
+<rect x="300" y="178" width="50" height="50" fill="#ecf0ec"/>
+<rect x="350" y="178" width="50" height="50" fill="#8aa5b3"/>
+<text x="-15" y="258" font-size="15">5</text>
+<rect x="0" y="228" width="50" height="50" fill="#8aa5b3"/>
+<rect x="50" y="228" width="50" height="50" fill="#ecf0ec"/>
+<rect x="100" y="228" width="50" height="50" fill="#8aa5b3"/>
+<rect x="150" y="228" width="50" height="50" fill="#ecf0ec"/>
+<rect x="200" y="228" width="50" height="50" fill="#8aa5b3"/>
+<rect x="250" y="228" width="50" height="50" fill="#ecf0ec"/>
+<text x="275" y="267" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="300" y="228" width="50" height="50" fill="#8aa5b3"/>
+<rect x="350" y="228" width="50" height="50" fill="#ecf0ec"/>
+<text x="-15" y="308" font-size="15">4</text>
+<rect x="0" y="278" width="50" height="50" fill="#ecf0ec"/>
+<rect x="50" y="278" width="50" height="50" fill="#8aa5b3"/>
+<rect x="100" y="278" width="50" height="50" fill="#ecf0ec"/>
+<rect x="150" y="278" width="50" height="50" fill="#8aa5b3"/>
+<rect x="200" y="278" width="50" height="50" fill="#ecf0ec"/>
+<text x="225" y="317" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9822;</text>
+<rect x="250" y="278" width="50" height="50" fill="#8aa5b3"/>
+<rect x="300" y="278" width="50" height="50" fill="#ecf0ec"/>
+<rect x="350" y="278" width="50" height="50" fill="#8aa5b3"/>
+<text x="-15" y="358" font-size="15">3</text>
+<rect x="0" y="328" width="50" height="50" fill="#8aa5b3"/>
+<rect x="50" y="328" width="50" height="50" fill="#ecf0ec"/>
+<rect x="100" y="328" width="50" height="50" fill="#8aa5b3"/>
+<rect x="150" y="328" width="50" height="50" fill="#ecf0ec"/>
+<rect x="200" y="328" width="50" height="50" fill="#8aa5b3"/>
+<rect x="250" y="328" width="50" height="50" fill="#ecf0ec"/>
+<text x="275" y="367" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9822;</text>
+<rect x="300" y="328" width="50" height="50" fill="#8aa5b3"/>
+<rect x="350" y="328" width="50" height="50" fill="#ecf0ec"/>
+<text x="375" y="367" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<text x="-15" y="408" font-size="15">2</text>
+<rect x="0" y="378" width="50" height="50" fill="#ecf0ec"/>
+<text x="25" y="417" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="50" y="378" width="50" height="50" fill="#8aa5b3"/>
+<rect x="100" y="378" width="50" height="50" fill="#ecf0ec"/>
+<rect x="150" y="378" width="50" height="50" fill="#8aa5b3"/>
+<rect x="200" y="378" width="50" height="50" fill="#ecf0ec"/>
+<rect x="250" y="378" width="50" height="50" fill="#8aa5b3"/>
+<text x="275" y="417" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="300" y="378" width="50" height="50" fill="#ecf0ec"/>
+<text x="325" y="417" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="350" y="378" width="50" height="50" fill="#8aa5b3"/>
+<text x="375" y="417" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9818;</text>
+<text x="-15" y="458" font-size="15">1</text>
+<rect x="0" y="428" width="50" height="50" fill="#8aa5b3"/>
+<text x="25" y="501" font-size="15">a</text>
+<rect x="50" y="428" width="50" height="50" fill="#ecf0ec"/>
+<text x="75" y="501" font-size="15">b</text>
+<rect x="100" y="428" width="50" height="50" fill="#8aa5b3"/>
+<text x="125" y="501" font-size="15">c</text>
+<rect x="150" y="428" width="50" height="50" fill="#ecf0ec"/>
+<text x="175" y="467" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9820;</text>
+<text x="175" y="501" font-size="15">d</text>
+<rect x="200" y="428" width="50" height="50" fill="#8aa5b3"/>
+<text x="225" y="501" font-size="15">e</text>
+<rect x="250" y="428" width="50" height="50" fill="#ecf0ec"/>
+<text x="275" y="501" font-size="15">f</text>
+<rect x="300" y="428" width="50" height="50" fill="#8aa5b3"/>
+<text x="325" y="501" font-size="15">g</text>
+<rect x="350" y="428" width="50" height="50" fill="#ecf0ec"/>
+<text x="375" y="501" font-size="15">h</text>
+</g>
+<g transform="translate(506 0)">
+<text x="200" y="33" font-size="21" font-weight="bold">Game 4 · after Ng5</text>
+<text x="200" y="59" font-size="19">Black to move · e8d7: legal (Bd7)</text>
+<text x="-15" y="108" font-size="15">8</text>
+<rect x="0" y="78" width="50" height="50" fill="#ecf0ec"/>
+<text x="25" y="117" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9820;</text>
+<rect x="50" y="78" width="50" height="50" fill="#8aa5b3"/>
+<rect x="100" y="78" width="50" height="50" fill="#ecf0ec"/>
+<rect x="150" y="78" width="50" height="50" fill="#8aa5b3"/>
+<rect x="200" y="78" width="50" height="50" fill="#f8be57"/>
+<text x="225" y="117" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9821;</text>
+<rect x="250" y="78" width="50" height="50" fill="#8aa5b3"/>
+<rect x="300" y="78" width="50" height="50" fill="#ecf0ec"/>
+<text x="325" y="117" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9818;</text>
+<rect x="350" y="78" width="50" height="50" fill="#8aa5b3"/>
+<text x="-15" y="158" font-size="15">7</text>
+<rect x="0" y="128" width="50" height="50" fill="#8aa5b3"/>
+<text x="25" y="167" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="50" y="128" width="50" height="50" fill="#ecf0ec"/>
+<text x="75" y="167" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="100" y="128" width="50" height="50" fill="#8aa5b3"/>
+<text x="125" y="167" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="150" y="128" width="50" height="50" fill="#47ccac"/>
+<rect x="200" y="128" width="50" height="50" fill="#8aa5b3"/>
+<text x="225" y="167" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9820;</text>
+<rect x="250" y="128" width="50" height="50" fill="#ecf0ec"/>
+<rect x="300" y="128" width="50" height="50" fill="#8aa5b3"/>
+<rect x="350" y="128" width="50" height="50" fill="#ecf0ec"/>
+<text x="-15" y="208" font-size="15">6</text>
+<rect x="0" y="178" width="50" height="50" fill="#ecf0ec"/>
+<rect x="50" y="178" width="50" height="50" fill="#8aa5b3"/>
+<rect x="100" y="178" width="50" height="50" fill="#ecf0ec"/>
+<rect x="150" y="178" width="50" height="50" fill="#8aa5b3"/>
+<rect x="200" y="178" width="50" height="50" fill="#ecf0ec"/>
+<rect x="250" y="178" width="50" height="50" fill="#8aa5b3"/>
+<text x="275" y="217" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9819;</text>
+<rect x="300" y="178" width="50" height="50" fill="#ecf0ec"/>
+<text x="325" y="217" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="#101828" stroke="#101828" stroke-width="1.2">&#9822;</text>
+<rect x="350" y="178" width="50" height="50" fill="#8aa5b3"/>
+<text x="-15" y="258" font-size="15">5</text>
+<rect x="0" y="228" width="50" height="50" fill="#8aa5b3"/>
+<rect x="50" y="228" width="50" height="50" fill="#ecf0ec"/>
+<rect x="100" y="228" width="50" height="50" fill="#8aa5b3"/>
+<rect x="150" y="228" width="50" height="50" fill="#ecf0ec"/>
+<text x="175" y="267" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="200" y="228" width="50" height="50" fill="#8aa5b3"/>
+<rect x="250" y="228" width="50" height="50" fill="#ecf0ec"/>
+<rect x="300" y="228" width="50" height="50" fill="#8aa5b3"/>
+<text x="325" y="267" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9822;</text>
+<rect x="350" y="228" width="50" height="50" fill="#ecf0ec"/>
+<text x="-15" y="308" font-size="15">4</text>
+<rect x="0" y="278" width="50" height="50" fill="#ecf0ec"/>
+<rect x="50" y="278" width="50" height="50" fill="#8aa5b3"/>
+<rect x="100" y="278" width="50" height="50" fill="#ecf0ec"/>
+<text x="125" y="317" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="150" y="278" width="50" height="50" fill="#8aa5b3"/>
+<rect x="200" y="278" width="50" height="50" fill="#ecf0ec"/>
+<rect x="250" y="278" width="50" height="50" fill="#8aa5b3"/>
+<text x="275" y="317" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="300" y="278" width="50" height="50" fill="#ecf0ec"/>
+<rect x="350" y="278" width="50" height="50" fill="#8aa5b3"/>
+<text x="-15" y="358" font-size="15">3</text>
+<rect x="0" y="328" width="50" height="50" fill="#8aa5b3"/>
+<text x="25" y="367" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="50" y="328" width="50" height="50" fill="#ecf0ec"/>
+<rect x="100" y="328" width="50" height="50" fill="#8aa5b3"/>
+<rect x="150" y="328" width="50" height="50" fill="#ecf0ec"/>
+<rect x="200" y="328" width="50" height="50" fill="#8aa5b3"/>
+<rect x="250" y="328" width="50" height="50" fill="#ecf0ec"/>
+<rect x="300" y="328" width="50" height="50" fill="#8aa5b3"/>
+<rect x="350" y="328" width="50" height="50" fill="#ecf0ec"/>
+<text x="-15" y="408" font-size="15">2</text>
+<rect x="0" y="378" width="50" height="50" fill="#ecf0ec"/>
+<rect x="50" y="378" width="50" height="50" fill="#8aa5b3"/>
+<text x="75" y="417" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="100" y="378" width="50" height="50" fill="#ecf0ec"/>
+<text x="125" y="417" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9823;</text>
+<rect x="150" y="378" width="50" height="50" fill="#8aa5b3"/>
+<rect x="200" y="378" width="50" height="50" fill="#ecf0ec"/>
+<rect x="250" y="378" width="50" height="50" fill="#8aa5b3"/>
+<rect x="300" y="378" width="50" height="50" fill="#ecf0ec"/>
+<rect x="350" y="378" width="50" height="50" fill="#8aa5b3"/>
+<text x="-15" y="458" font-size="15">1</text>
+<rect x="0" y="428" width="50" height="50" fill="#8aa5b3"/>
+<text x="25" y="501" font-size="15">a</text>
+<rect x="50" y="428" width="50" height="50" fill="#ecf0ec"/>
+<text x="75" y="501" font-size="15">b</text>
+<rect x="100" y="428" width="50" height="50" fill="#8aa5b3"/>
+<text x="125" y="467" font-family="DejaVu Sans, Apple Symbols, Segoe UI Symbol, serif" font-size="42" fill="white" stroke="#101828" stroke-width="1.2">&#9818;</text>
+<text x="125" y="501" font-size="15">c</text>
+<rect x="150" y="428" width="50" height="50" fill="#ecf0ec"/>
+<text x="175" y="501" font-size="15">d</text>
+<rect x="200" y="428" width="50" height="50" fill="#8aa5b3"/>
+<text x="225" y="501" font-size="15">e</text>
+<rect x="250" y="428" width="50" height="50" fill="#ecf0ec"/>
+<text x="275" y="501" font-size="15">f</text>
+<rect x="300" y="428" width="50" height="50" fill="#8aa5b3"/>
+<text x="325" y="501" font-size="15">g</text>
+<rect x="350" y="428" width="50" height="50" fill="#ecf0ec"/>
+<text x="375" y="501" font-size="15">h</text>
+</g>
+</g></svg>

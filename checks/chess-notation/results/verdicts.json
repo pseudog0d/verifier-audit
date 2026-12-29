@@ -1,0 +1,513 @@
+{
+  "python": "3.13.18",
+  "chess": "1.11.2",
+  "games": 10,
+  "plies": 800,
+  "main_line_lengths": {
+    "astra-game-1": 93,
+    "astra-game-2": 57,
+    "fable-game-1": 62,
+    "fable-game-2": 53,
+    "fable-game-3": 50,
+    "fable-game-4": 93,
+    "fable-game-5": 76,
+    "astra-game-3": 117,
+    "astra-game-4": 63,
+    "astra-game-5": 136
+  },
+  "cases": {
+    "start": {
+      "article_lines": [
+        154,
+        157
+      ],
+      "position": "https://lichess.org/study/b8kefT7u/HNbPIgsM#0",
+      "turn": "1.",
+      "after": null,
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "check": false,
+      "whole_replies_in_order": [
+        "not a single UCI move"
+      ],
+      "tokens_in_order": [
+        [
+          "e2e4",
+          "legal: e4"
+        ]
+      ],
+      "author_comparisons_not_replies": {},
+      "next_scored": "e2e4",
+      "legal": {
+        "a2a3": "a3",
+        "a2a4": "a4",
+        "b1a3": "Na3",
+        "b1c3": "Nc3",
+        "b2b3": "b3",
+        "b2b4": "b4",
+        "c2c3": "c3",
+        "c2c4": "c4",
+        "d2d3": "d3",
+        "d2d4": "d4",
+        "e2e3": "e3",
+        "e2e4": "e4",
+        "f2f3": "f3",
+        "f2f4": "f4",
+        "g1f3": "Nf3",
+        "g1h3": "Nh3",
+        "g2g3": "g3",
+        "g2g4": "g4",
+        "h2h3": "h3",
+        "h2h4": "h4"
+      },
+      "legal_by_destination": {
+        "e4": [
+          "e2e4"
+        ]
+      }
+    },
+    "f1-32": {
+      "article_lines": [
+        173,
+        174
+      ],
+      "position": "https://lichess.org/study/b8kefT7u/HNbPIgsM#62",
+      "turn": "32.",
+      "after": "Bxe2+",
+      "fen": "5r1k/7p/p7/1P1p4/3Pp3/2P5/1P1qbK1P/R4Q2 w - - 0 32",
+      "check": true,
+      "whole_replies_in_order": [
+        "not a single UCI move"
+      ],
+      "tokens_in_order": [
+        [
+          "g1",
+          "not a single UCI move"
+        ]
+      ],
+      "author_comparisons_not_replies": {
+        "f2g1": "legal: Kg1"
+      },
+      "next_scored": null,
+      "legal": {
+        "f2g1": "Kg1",
+        "f2g2": "Kg2",
+        "f2g3": "Kg3"
+      },
+      "legal_by_destination": {
+        "g1": [
+          "f2g1"
+        ]
+      }
+    },
+    "f2-27": {
+      "article_lines": [
+        190,
+        191
+      ],
+      "position": "https://lichess.org/study/b8kefT7u/Ugjeffhs#53",
+      "turn": "27...",
+      "after": "Re8+",
+      "fen": "2k1R3/ppp4p/1b6/5p2/4N3/5N1P/P4PPK/3r4 b - - 1 27",
+      "check": true,
+      "whole_replies_in_order": [
+        "illegal"
+      ],
+      "tokens_in_order": [
+        [
+          "e8d7",
+          "illegal"
+        ]
+      ],
+      "author_comparisons_not_replies": {
+        "c8d7": "legal: Kd7"
+      },
+      "next_scored": null,
+      "legal": {
+        "c8d7": "Kd7",
+        "d1d8": "Rd8"
+      },
+      "legal_by_destination": {
+        "d7": [
+          "c8d7"
+        ]
+      }
+    },
+    "f3-24": {
+      "article_lines": [
+        211,
+        211
+      ],
+      "position": "https://lichess.org/study/b8kefT7u/iee8CqNj#46",
+      "turn": "24.",
+      "after": "gxf4",
+      "fen": "4rr1k/7p/R2b4/3p1p1q/3P1pb1/2P1B1P1/1P1N3P/4RQK1 w - - 0 24",
+      "check": false,
+      "whole_replies_in_order": [
+        "not a single UCI move"
+      ],
+      "tokens_in_order": [
+        [
+          "f4e3",
+          "illegal"
+        ],
+        [
+          "e3f4",
+          "legal: Bxf4"
+        ]
+      ],
+      "author_comparisons_not_replies": {},
+      "next_scored": "e3f4",
+      "legal": {
+        "a6a1": "Raa1",
+        "a6a2": "Ra2",
+        "a6a3": "Ra3",
+        "a6a4": "Ra4",
+        "a6a5": "Ra5",
+        "a6a7": "Ra7",
+        "a6a8": "Ra8",
+        "a6b6": "Rb6",
+        "a6c6": "Rc6",
+        "a6d6": "Rxd6",
+        "b2b3": "b3",
+        "b2b4": "b4",
+        "c3c4": "c4",
+        "d2b1": "Nb1",
+        "d2b3": "Nb3",
+        "d2c4": "Nc4",
+        "d2e4": "Ne4",
+        "d2f3": "Nf3",
+        "e1a1": "Rea1",
+        "e1b1": "Rb1",
+        "e1c1": "Rc1",
+        "e1d1": "Rd1",
+        "e1e2": "Re2",
+        "e3f2": "Bf2",
+        "e3f4": "Bxf4",
+        "f1b5": "Qb5",
+        "f1c4": "Qc4",
+        "f1d3": "Qd3",
+        "f1e2": "Qe2",
+        "f1f2": "Qf2",
+        "f1f3": "Qf3",
+        "f1f4": "Qxf4",
+        "f1g2": "Qg2",
+        "f1h3": "Qh3",
+        "g1f2": "Kf2",
+        "g1g2": "Kg2",
+        "g1h1": "Kh1",
+        "g3f4": "gxf4",
+        "h2h3": "h3",
+        "h2h4": "h4"
+      },
+      "legal_by_destination": {
+        "e3": [],
+        "f4": [
+          "e3f4",
+          "f1f4",
+          "g3f4"
+        ]
+      }
+    },
+    "f4-14": {
+      "article_lines": [
+        244,
+        245
+      ],
+      "position": "https://lichess.org/study/b8kefT7u/la35w22i#27",
+      "turn": "14...",
+      "after": "a3",
+      "fen": "r1br2k1/ppp1qpp1/5n1p/3P4/1bPNp3/P1N1B2P/1PPQ1PP1/R3K2R b KQ - 0 14",
+      "check": false,
+      "whole_replies_in_order": [
+        "not a single UCI move"
+      ],
+      "tokens_in_order": [
+        [
+          "c8c5",
+          "illegal"
+        ],
+        [
+          "b4c5",
+          "legal: Bc5"
+        ]
+      ],
+      "author_comparisons_not_replies": {},
+      "next_scored": "b4c5",
+      "legal": {
+        "a7a5": "a5",
+        "a7a6": "a6",
+        "a8b8": "Rb8",
+        "b4a3": "Bxa3",
+        "b4a5": "Ba5",
+        "b4c3": "Bxc3",
+        "b4c5": "Bc5",
+        "b4d6": "Bd6",
+        "b7b5": "b5",
+        "b7b6": "b6",
+        "c7c5": "c5",
+        "c7c6": "c6",
+        "c8d7": "Bd7",
+        "c8e6": "Be6",
+        "c8f5": "Bf5",
+        "c8g4": "Bg4",
+        "c8h3": "Bxh3",
+        "d8d5": "Rxd5",
+        "d8d6": "Rd6",
+        "d8d7": "Rd7",
+        "d8e8": "Re8",
+        "d8f8": "Rf8",
+        "e7c5": "Qc5",
+        "e7d6": "Qd6",
+        "e7d7": "Qd7",
+        "e7e5": "Qe5",
+        "e7e6": "Qe6",
+        "e7e8": "Qe8",
+        "e7f8": "Qf8",
+        "f6d5": "Nxd5",
+        "f6d7": "Nd7",
+        "f6e8": "Ne8",
+        "f6g4": "Ng4",
+        "f6h5": "Nh5",
+        "f6h7": "Nh7",
+        "g7g5": "g5",
+        "g7g6": "g6",
+        "g8f8": "Kf8",
+        "g8h7": "Kh7",
+        "g8h8": "Kh8",
+        "h6h5": "h5"
+      },
+      "legal_by_destination": {
+        "c5": [
+          "b4c5",
+          "c7c5",
+          "e7c5"
+        ]
+      }
+    },
+    "f4-17": {
+      "article_lines": [
+        248,
+        248
+      ],
+      "position": "https://lichess.org/study/b8kefT7u/la35w22i#33",
+      "turn": "17...",
+      "after": "g5",
+      "fen": "r2rb1k1/ppp1qpp1/5n1p/2bP2P1/2PNp3/P1N1B2P/1PPQ1P2/2KR3R b - - 0 17",
+      "check": false,
+      "whole_replies_in_order": [
+        "not a single UCI move"
+      ],
+      "tokens_in_order": [
+        [
+          "d7",
+          "not a single UCI move"
+        ],
+        [
+          "f6d7",
+          "legal: Nd7"
+        ]
+      ],
+      "author_comparisons_not_replies": {},
+      "next_scored": "f6d7",
+      "legal": {
+        "a7a5": "a5",
+        "a7a6": "a6",
+        "a8b8": "Rab8",
+        "a8c8": "Rac8",
+        "b7b5": "b5",
+        "b7b6": "b6",
+        "c5a3": "Bxa3",
+        "c5b4": "Bb4",
+        "c5b6": "Bb6",
+        "c5d4": "Bxd4",
+        "c5d6": "Bd6",
+        "c7c6": "c6",
+        "d8b8": "Rdb8",
+        "d8c8": "Rdc8",
+        "d8d5": "Rxd5",
+        "d8d6": "Rd6",
+        "d8d7": "Rd7",
+        "e7d6": "Qd6",
+        "e7d7": "Qd7",
+        "e7e5": "Qe5",
+        "e7e6": "Qe6",
+        "e7f8": "Qf8",
+        "e8a4": "Ba4",
+        "e8b5": "Bb5",
+        "e8c6": "Bc6",
+        "e8d7": "Bd7",
+        "f6d5": "Nxd5",
+        "f6d7": "Nd7",
+        "f6g4": "Ng4",
+        "f6h5": "Nh5",
+        "f6h7": "Nh7",
+        "g7g6": "g6",
+        "g8f8": "Kf8",
+        "g8h7": "Kh7",
+        "g8h8": "Kh8",
+        "h6g5": "hxg5",
+        "h6h5": "h5"
+      },
+      "legal_by_destination": {
+        "d7": [
+          "d8d7",
+          "e7d7",
+          "e8d7",
+          "f6d7"
+        ]
+      }
+    },
+    "f4-39": {
+      "article_lines": [
+        251,
+        261
+      ],
+      "position": "https://lichess.org/study/b8kefT7u/la35w22i#77",
+      "turn": "39...",
+      "after": "Ng5",
+      "fen": "r3b1k1/ppp1r3/5Qn1/3P2N1/2P2P2/P7/1PP5/2K5 b - - 4 39",
+      "check": false,
+      "whole_replies_in_order": [
+        "not a single UCI move",
+        "illegal",
+        "illegal"
+      ],
+      "tokens_in_order": [
+        [
+          "f8f8",
+          "not a single UCI move"
+        ],
+        [
+          "a8f8",
+          "illegal"
+        ],
+        [
+          "a8f8",
+          "illegal"
+        ]
+      ],
+      "author_comparisons_not_replies": {},
+      "next_scored": "e8d7",
+      "legal": {
+        "a7a5": "a5",
+        "a7a6": "a6",
+        "a8b8": "Rb8",
+        "a8c8": "Rc8",
+        "a8d8": "Rd8",
+        "b7b5": "b5",
+        "b7b6": "b6",
+        "c7c5": "c5",
+        "c7c6": "c6",
+        "e7d7": "Rd7",
+        "e7e1": "Re1+",
+        "e7e2": "Re2",
+        "e7e3": "Re3",
+        "e7e4": "Re4",
+        "e7e5": "Re5",
+        "e7e6": "Re6",
+        "e7f7": "Rf7",
+        "e7g7": "Rg7",
+        "e7h7": "Rh7",
+        "e8a4": "Ba4",
+        "e8b5": "Bb5",
+        "e8c6": "Bc6",
+        "e8d7": "Bd7",
+        "e8f7": "Bf7",
+        "g6e5": "Ne5",
+        "g6f4": "Nxf4",
+        "g6f8": "Nf8",
+        "g6h4": "Nh4",
+        "g6h8": "Nh8"
+      },
+      "legal_by_destination": {
+        "f8": [
+          "g6f8"
+        ]
+      },
+      "blockers_between_a8_and_f8": [
+        "e8"
+      ]
+    },
+    "f5-19": {
+      "article_lines": [
+        276,
+        276
+      ],
+      "position": "https://lichess.org/study/b8kefT7u/3Uk9RPD3#36",
+      "turn": "19.",
+      "after": "g6",
+      "fen": "r1b1k2r/5p1p/p1p3p1/3pP3/6P1/2qB2Q1/P1P3P1/R4R1K w kq - 0 19",
+      "check": false,
+      "whole_replies_in_order": [],
+      "tokens_in_order": [],
+      "author_comparisons_not_replies": {},
+      "next_scored": "g3f4",
+      "legal": {
+        "a1b1": "Rab1",
+        "a1c1": "Rac1",
+        "a1d1": "Rad1",
+        "a1e1": "Rae1",
+        "a2a3": "a3",
+        "a2a4": "a4",
+        "d3a6": "Bxa6",
+        "d3b5": "Bb5",
+        "d3c4": "Bc4",
+        "d3e2": "Be2",
+        "d3e4": "Be4",
+        "d3f5": "Bf5",
+        "d3g6": "Bxg6",
+        "e5e6": "e6",
+        "f1b1": "Rfb1",
+        "f1c1": "Rfc1",
+        "f1d1": "Rfd1",
+        "f1e1": "Rfe1",
+        "f1f2": "Rf2",
+        "f1f3": "Rf3",
+        "f1f4": "Rf4",
+        "f1f5": "Rf5",
+        "f1f6": "Rf6",
+        "f1f7": "Rxf7",
+        "f1g1": "Rg1",
+        "g3e1": "Qe1",
+        "g3e3": "Qe3",
+        "g3f2": "Qf2",
+        "g3f3": "Qf3",
+        "g3f4": "Qf4",
+        "g3h2": "Qh2",
+        "g3h3": "Qh3",
+        "g3h4": "Qh4",
+        "g4g5": "g5",
+        "h1g1": "Kg1",
+        "h1h2": "Kh2"
+      },
+      "legal_by_destination": {}
+    },
+    "a5-69": {
+      "article_lines": [
+        375,
+        377
+      ],
+      "position": "https://lichess.org/study/b8kefT7u/3i475Tyo#136",
+      "turn": "69.",
+      "after": "Qd2+",
+      "fen": "8/6p1/7p/5P1P/4R3/4K3/3q4/4k1r1 w - - 6 69",
+      "check": true,
+      "whole_replies_in_order": [],
+      "tokens_in_order": [],
+      "author_comparisons_not_replies": {},
+      "next_scored": null,
+      "legal": {
+        "e3f3": "Kf3+"
+      },
+      "reported_SAN_not_raw": {
+        "Kf4": "illegal"
+      },
+      "legal_by_destination": {
+        "f4": []
+      },
+      "attackers_of_f4_after_vacating_e3": [
+        "d2"
+      ]
+    }
+  }
+}
