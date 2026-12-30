@@ -22,3 +22,14 @@ jobs:
         run: ruff check .
       - name: Test
         run: pytest -q
+      - name: Check installed command outside the checkout
+        shell: bash
+        run: |
+          fixtures="$PWD/tests/fixtures/tasks"
+          cd "$RUNNER_TEMP"
+          clean=$(verifier-audit check "$fixtures/clean")
+          grep '^0 finding(s):' <<< "$clean"
+          status=0
+          warning=$(verifier-audit check "$fixtures/reward_bad" --select VA301) || status=$?
+          test "$status" -eq 1
+          grep -F ': VA301 [warning]' <<< "$warning"
