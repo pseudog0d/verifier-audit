@@ -197,6 +197,8 @@ def test_verify_time_installs_and_fetches():
         (SH, 6, WARN),  # curl ... | sh
         (SH, 7, WARN),  # pip install, continued on the next line
         (SH, 9, WARN),  # uvx
+        (SH, 14, WARN),  # pip3.12 install
+        (SH, 15, WARN),  # pip3.12 download
         (PY, 7, WARN),  # requests.get on a dotted public host, through a constant
     }
 

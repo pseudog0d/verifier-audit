@@ -11,3 +11,5 @@ if uvx -p 3.12 -w pytest==8.4.1 pytest /tests/test_outputs.py; then
 else
   echo 0 > /logs/verifier/reward.txt
 fi
+pip3.12 install pytest
+pip3.12 download requests

@@ -22,7 +22,7 @@ from verifier_audit.rules._common import (
 _SEP = r"(?:^|[\s;&|(`!]|\$\()"
 # Install and fetch commands. Each is reported unless an offline flag is on the same line.
 _INSTALLS = [
-    re.compile(_SEP + r"(?:sudo\s+)?(?:pip3?|python3?(?:\.\d+)?\s+-m\s+pip)"
+    re.compile(_SEP + r"(?:sudo\s+)?(?:pip(?:3(?:\.\d+)?)?|python3?(?:\.\d+)?\s+-m\s+pip)"
                r"\s+(?:install|download)\b"),
     re.compile(_SEP + r"uv\s+(?:pip\s+install|add|sync|tool\s+install)\b"),
     re.compile(_SEP + r"uv\s+run\b[^;&|]*\s--with\b"),

@@ -321,8 +321,9 @@ grading code are not modelled.
 index, a mirror or a web site being up and unchanged, and fails outright when the verifier runs
 without network.
 
-**Reports.** In shell scripts: `pip install`/`pip download`, `uv pip install`, `uv add`,
-`uv sync`, `uv tool install`, `uv run --with`, `uvx`, `npm install/ci`, `yarn`/`pnpm install`,
+**Reports.** In shell scripts: `pip install` and `pip download` (also with `pip3` or a
+versioned command such as `pip3.12`), `uv pip install`, `uv add`, `uv sync`, `uv tool install`,
+`uv run --with`, `uvx`, `npm install/ci`, `yarn`/`pnpm install`,
 `apt-get install/update`, `apk add`, `conda install`, `gem install`, `cargo install`,
 `go install/get`; `curl`, `wget` and `git clone` of a URL on a public host, or piped into a
 shell. In Python: HTTP calls (`get`, `post`, `urlopen`, `Request`, `goto`, ...) whose URL
